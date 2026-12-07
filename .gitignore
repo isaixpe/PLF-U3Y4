@@ -1,0 +1,4 @@
+inventario.pldata
+inventario.pldata.tmp
+__pycache__/
+*.pyc
